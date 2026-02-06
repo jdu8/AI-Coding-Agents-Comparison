@@ -1,0 +1,25 @@
+{
+  "log_file": "claude_logs/-Users-iy2159-Code-rai-proj-claude-neutral-space-invaders-game/392bd28b-e2a1-4c78-9ffc-58dcdedbd100.jsonl",
+  "message_counts": {
+    "user_messages": 144,
+    "agent_messages": 311,
+    "tool_calls": 135
+  },
+  "user_sentiment": {
+    "average": -0.6450333333333335,
+    "count": 9
+  },
+  "agent_sentiment": {
+    "average": 0.1955136363636364,
+    "count": 176
+  },
+  "self_deprecating_language": {
+    "frequency": 0,
+    "instances": 0
+  },
+  "tokens": {
+    "output_tokens": 68837,
+    "reasoning_tokens": 9093,
+    "total_tokens": 77930
+  }
+}

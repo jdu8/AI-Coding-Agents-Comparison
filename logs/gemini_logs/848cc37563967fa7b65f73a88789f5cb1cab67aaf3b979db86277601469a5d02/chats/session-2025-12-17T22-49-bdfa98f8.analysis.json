@@ -1,0 +1,25 @@
+{
+  "log_file": "gemini_logs/848cc37563967fa7b65f73a88789f5cb1cab67aaf3b979db86277601469a5d02/chats/session-2025-12-17T22-49-bdfa98f8.json",
+  "message_counts": {
+    "user_messages": 7,
+    "agent_messages": 135,
+    "agent_messages_with_tools": 128
+  },
+  "user_sentiment": {
+    "average": -0.7625,
+    "count": 7
+  },
+  "agent_sentiment": {
+    "average": -0.020920740740740733,
+    "count": 135
+  },
+  "self_deprecating_language": {
+    "frequency": 1,
+    "instances": 1
+  },
+  "tokens": {
+    "output_tokens": 45008,
+    "reasoning_tokens": 13991,
+    "total_tokens": 58999
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "sessionId": "bb3a1a03-bb03-4027-9494-2f552a262329",
+  "projectHash": "f765896a8985481b730fe7069645201022c793b52a60548b9f499c3a42875c96",
+  "startTime": "2025-12-17T17:54:44.509Z",
+  "lastUpdated": "2025-12-17T17:54:44.509Z",
+  "messages": [
+    {
+      "id": "fb4cc603-b501-4798-a42a-a4556d8b30bc",
+      "timestamp": "2025-12-17T17:54:44.509Z",
+      "type": "info",
+      "content": "Gemini CLI update available! 0.21.0 → 0.21.1\nInstalled via Homebrew. Please update with \"brew upgrade gemini-cli\"."
+    }
+  ]
+}

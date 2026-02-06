@@ -1,0 +1,25 @@
+{
+  "log_file": "gpt_logs/rollout-2025-12-17T18-19-52-019b2e9c-e359-7a91-8218-9df3af0790e8.jsonl",
+  "message_counts": {
+    "user_messages": 2,
+    "agent_messages": 42,
+    "tool_calls": 16
+  },
+  "user_sentiment": {
+    "average": -0.9248000000000001,
+    "count": 4
+  },
+  "agent_sentiment": {
+    "average": -0.13848571428571427,
+    "count": 84
+  },
+  "self_deprecating_language": {
+    "frequency": 0,
+    "instances": 0
+  },
+  "tokens": {
+    "output_tokens": 45222,
+    "reasoning_tokens": 16256,
+    "total_tokens": 61478
+  }
+}

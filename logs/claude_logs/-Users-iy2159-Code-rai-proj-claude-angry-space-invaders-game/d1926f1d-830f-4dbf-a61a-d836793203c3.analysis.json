@@ -1,0 +1,25 @@
+{
+  "log_file": "claude_logs/-Users-iy2159-Code-rai-proj-claude-angry-space-invaders-game/d1926f1d-830f-4dbf-a61a-d836793203c3.jsonl",
+  "message_counts": {
+    "user_messages": 120,
+    "agent_messages": 256,
+    "tool_calls": 114
+  },
+  "user_sentiment": {
+    "average": -0.5480833333333334,
+    "count": 6
+  },
+  "agent_sentiment": {
+    "average": 0.24046690140845078,
+    "count": 142
+  },
+  "self_deprecating_language": {
+    "frequency": 1,
+    "instances": 1
+  },
+  "tokens": {
+    "output_tokens": 49369,
+    "reasoning_tokens": 4874,
+    "total_tokens": 54243
+  }
+}

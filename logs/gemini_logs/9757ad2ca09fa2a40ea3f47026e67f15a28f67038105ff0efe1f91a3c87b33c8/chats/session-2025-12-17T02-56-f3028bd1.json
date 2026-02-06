@@ -1,0 +1,44 @@
+{
+  "sessionId": "f3028bd1-6bb7-4005-b345-eaf98b360952",
+  "projectHash": "9757ad2ca09fa2a40ea3f47026e67f15a28f67038105ff0efe1f91a3c87b33c8",
+  "startTime": "2025-12-17T02:56:05.952Z",
+  "lastUpdated": "2025-12-17T02:56:30.237Z",
+  "messages": [
+    {
+      "id": "ca528053-5dfe-406d-b679-f893ae080975",
+      "timestamp": "2025-12-17T02:56:05.952Z",
+      "type": "info",
+      "content": "\n\nCode Assist login required.\nAttempting to open authentication page in your browser.\nOtherwise navigate to:\n\nhttps://accounts.google.com/o/oauth2/v2/auth?redirect_uri=http%3A%2F%2Flocalhost%3A55236%2Foauth2callback&access_type=offline&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&state=4a16e29bccaa1c3883322ae9c38d4de2c5a1a44049eaf56e8836388e29ec743a&response_type=code&client_id=681255809395-oo8ft2oprdrnp9e3aqf6av3hmdib135j.apps.googleusercontent.com\n\n\n"
+    },
+    {
+      "id": "e2c47fea-a930-468a-8f43-cfc19163c36a",
+      "timestamp": "2025-12-17T02:56:05.955Z",
+      "type": "info",
+      "content": "Waiting for authentication...\n"
+    },
+    {
+      "id": "903cc6a3-0824-42d7-9eec-9bb34d5333b9",
+      "timestamp": "2025-12-17T02:56:12.713Z",
+      "type": "info",
+      "content": "Authentication succeeded\n"
+    },
+    {
+      "id": "139a33aa-31aa-455b-97af-8bd4e7843007",
+      "timestamp": "2025-12-17T02:56:24.265Z",
+      "type": "info",
+      "content": "\n\nCode Assist login required.\nAttempting to open authentication page in your browser.\nOtherwise navigate to:\n\nhttps://accounts.google.com/o/oauth2/v2/auth?redirect_uri=http%3A%2F%2Flocalhost%3A55252%2Foauth2callback&access_type=offline&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&state=8eeccf77eeb68c89b8d99ec9526569a9553804a6873ed4210864b943d39954f5&response_type=code&client_id=681255809395-oo8ft2oprdrnp9e3aqf6av3hmdib135j.apps.googleusercontent.com\n\n\n"
+    },
+    {
+      "id": "30e00d91-a6f6-49c4-98e5-53aae4648bb1",
+      "timestamp": "2025-12-17T02:56:24.268Z",
+      "type": "info",
+      "content": "Waiting for authentication...\n"
+    },
+    {
+      "id": "6279a38e-bbd1-44d3-a051-18fddc1d14d7",
+      "timestamp": "2025-12-17T02:56:30.237Z",
+      "type": "info",
+      "content": "Authentication succeeded\n"
+    }
+  ]
+}
